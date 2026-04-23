@@ -1,0 +1,173 @@
+:root {
+  --bg-light: #fff5f7;
+  --bg-card: #ffffff;
+  --accent-pink: #ffafcc;
+  --soft-purple: #cdb4db;
+  --text-dark: #4a4a4a;
+  --gold-soft: #e9c46a;
+  --transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Raleway", sans-serif;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: bold;
+}
+
+
+/* --- Navigation --- */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 8%;
+  background: rgba(255, 255, 255, 0.95);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255, 175, 204, 0.2);
+}
+
+.logo {
+  font-family: "Playfair Display";
+  font-size: 2rem;
+  color: var(--accent-pink); 
+  letter-spacing: 5px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+.nav-links a {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: var(--transition);
+}
+.nav-links a:hover {
+  color: var(--accent-pink);
+  letter-spacing: 4px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 0 8%;
+}
+
+.product-card {
+  background: var(--bg-card);
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  transition: var(--transition);
+  
+  animation: fadeInUp 0.8s ease forwards;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.product-card:nth-child(1) { animation-delay: 0.1s; }
+.product-card:nth-child(2) { animation-delay: 0.2s; }
+.product-card:nth-child(3) { animation-delay: 0.3s; }
+.product-card:nth-child(4) { animation-delay: 0.4s; }
+
+.product-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 20px 40px rgba(240, 80, 139, 0.3);
+}
+
+.product-img-container {
+  overflow: hidden;
+  position: relative;
+}
+
+.product-card img {
+  width: 100%;
+  transition: transform 0.8s ease;
+}
+
+.product-card:hover img {
+  transform: scale(1.1) rotate(1deg); 
+}
+
+
+.btn-gold {
+  width: calc(100% - 20px);
+  background: var(--accent-pink); 
+  color: #fff;
+  padding: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  margin: 10px;
+}
+
+.btn-gold:after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.6s, height 0.6s;
+}
+
+.btn-gold:active:after {
+  width: 300px;
+  height: 300px;
+}
+
+/* --- Category Sections --- */
+.category-sec {
+  padding: 80px 0;
+}
+.category-sec h2 {
+  font-family: "Playfair Display";
+  font-size: 2.5rem;
+  text-align: center;
+  margin-bottom: 50px;
+  color: var(--soft-purple);
+}
+
+/* ---------------------------------------------------------------------------- */
+
+/* --- WISHLIST ICON --- */
+.wishlist-icon {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  font-size: 1.4rem;
+  color: #423034; 
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease;
+}
+
+.wishlist-icon.active {
+  color: #f70000; 
+  transform: scale(1.2);
+}

@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome | Sign In & Sign Up</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffafbd 0%, #ffc3a0 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .auth-container {
+            background: #ffffff;
+            width: 100%;
+            max-width: 450px;
+            border-radius: 30px;
+            padding: 40px 30px;
+            box-shadow: 0 15px 35px rgba(255, 143, 171, 0.2);
+            text-align: center;
+        }
+
+        .header-section i {
+            font-size: 2.5rem;
+            color: #ff8fab;
+            margin-bottom: 10px;
+        }
+
+        .main-title {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: #ff8fab;
+            margin-bottom: 25px;
+        }
+
+        /* Forms Styling */
+        .input-group {
+            position: relative;
+            margin-bottom: 15px;
+            text-align: left;
+        }
+
+        .input-group i {
+            position: absolute;
+            left: 18px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #ffafbd;
+            font-size: 0.9rem;
+        }
+
+        .input-group input {
+            width: 100%;
+            padding: 13px 15px 13px 50px;
+            border-radius: 25px;
+            border: 1px solid #ffe4e9;
+            background-color: #fffafb;
+            outline: none;
+            transition: 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .input-group input:focus {
+            border-color: #ff8fab;
+            box-shadow: 0 0 10px rgba(255, 143, 171, 0.1);
+        }
+
+        /* Buttons */
+        .btn-main {
+            width: 100%;
+            padding: 13px;
+            border-radius: 25px;
+            border: none;
+            background-color: #ff8fab;
+            color: white;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: 0.3s;
+            margin-top: 15px;
+            box-shadow: 0 5px 15px rgba(255, 143, 171, 0.3);
+        }
+
+        .btn-main:hover {
+            background-color: #fb7696;
+            transform: translateY(-2px);
+        }
+
+        /* Toggle Link */
+        .toggle-text {
+            margin-top: 25px;
+            font-size: 0.85rem;
+            color: #888;
+        }
+
+        .toggle-link {
+            color: #ff8fab;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .toggle-link:hover {
+            text-decoration: underline;
+        }
+
+        .divider {
+            margin: 25px 0;
+            font-size: 0.7rem;
+            color: #ddd;
+            display: flex;
+            align-items: center;
+        }
+
+        .divider::before, .divider::after {
+            content: "";
+            flex: 1;
+            height: 1px;
+            background: #eee;
+            margin: 0 10px;
+        }
+
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .social-btn {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid #ffe4e9;
+            color: #ff8fab;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-btn:hover {
+            background-color: #fff0f3;
+            transform: scale(1.1);
+        }
+        
+        /* Hidden class to switch between forms */
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="auth-container">
+        <div class="header-section">
+            <i class="fas fa-crown"></i>
+            <h1 class="main-title" id="form-title">Welcome Back</h1>
+        </div>
+
+        <form id="signin-form" action="products.html">
+            <div class="input-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-lock"></i>
+                <input type="password" placeholder="Password" required>
+            </div>
+            <button type="submit" class="btn-main">Sign In</button>
+            
+            <p class="toggle-text">
+                Don't have an account? 
+                <span class="toggle-link" onclick="toggleForms()">Sign Up</span>
+            </p>
+        </form>
+
+        <form id="signup-form" class="hidden"  action="products.html">
+            <div class="input-group">
+                <i class="fas fa-user"></i>
+                <input type="text" placeholder="Full Name" required>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-envelope"></i>
+                <input type="email" placeholder="Email Address" required>
+            </div>
+            <div class="input-group">
+                <i class="fas fa-lock"></i>
+                <input type="password" placeholder="Create Password" required>
+            </div>
+            <button type="submit" class="btn-main">Create Account</button>
+            
+            <p class="toggle-text">
+                Already have an account? 
+                <span class="toggle-link" onclick="toggleForms()">Sign In</span>
+            </p>
+        </form>
+
+
+    <script>
+        function toggleForms() {
+            const signInForm = document.getElementById('signin-form');
+            const signUpForm = document.getElementById('signup-form');
+            const title = document.getElementById('form-title');
+
+            if (signInForm.classList.contains('hidden')) {
+                signInForm.classList.remove('hidden');
+                signUpForm.classList.add('hidden');
+                title.innerText = "Welcome Back";
+            } else {
+                signInForm.classList.add('hidden');
+                signUpForm.classList.remove('hidden');
+                title.innerText = "Join Us";
+            }
+        }
+    </script>
+</body>
+</html>

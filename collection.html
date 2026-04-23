@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Special Offers | Luxe Collection</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #ffffff;
+            font-family: 'Raleway', sans-serif;
+            color: #4a4a4a;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 5%;
+        }
+
+        .collection-header {
+            text-align: center;
+            padding: 80px 20px 40px;
+        }
+
+        .collection-header h1 {
+            font-family: 'Playfair Display';
+            font-size: 3.5rem;
+            color: #ffb7c5;
+            margin-bottom: 10px;
+        }
+
+        .promo-banner {
+            background: #ffb7c5;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            font-size: 0.8rem;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            font-weight: 600;
+            margin-bottom: 50px;
+        }
+
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 40px;
+            margin-bottom: 80px;
+        }
+
+        .product-card {
+            background: #ffffff;
+            position: relative; 
+            border: 1px solid #f1f1f1;
+            text-align: center;
+            border-radius: 20px;
+        }
+
+        .product-card:hover{
+          transform: translateY(-20deg);
+          scale:1.1;
+        }
+        .sale-badge {
+            position: absolute;
+            top: 15px;
+            left: 15px;
+            background: #ffb7c5;
+            color: white;
+            padding: 5px 15px;
+            font-size: 0.7rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            z-index: 10;
+            border-radius: 2px;
+        }
+
+        .image-box {
+            width: 100%;
+            aspect-ratio: 3/4;
+            overflow: hidden;
+        }
+
+        .image-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .product-info {
+            padding: 25px 15px;
+        }
+
+        .product-info h3 {
+            font-family: 'Playfair Display';
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+
+      
+        .price-container {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .old-price {
+            text-decoration: line-through;
+            color: #999;
+            font-size: 0.9rem;
+        }
+
+        .new-price {
+            color: #ffb7c5;
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .buy-btn {
+            display: block;
+            width: 100%;
+            padding: 15px;
+            background: #4a4a4a; 
+            color: white;
+            text-decoration: none;
+            margin-top: 15px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-radius: 20px;
+        }
+
+        .buy-btn:hover {
+            background: #ffb7c5;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="promo-banner">
+        Limited Time Offer: Use Code LUXE20 for 20% Extra Discount
+    </div>
+
+    <div class="container">
+        <header class="collection-header">
+            <h1>Exclusive Offers</h1>
+            <p style="color: #888; text-transform: uppercase; letter-spacing: 2px; font-size: 0.8rem;">Discover our curated sale items</p>
+        </header>
+
+        <div class="products-grid">
+            
+            <div class="product-card">
+                <div class="sale-badge">SALE -30%</div>
+                <div class="image-box">
+                    <img src="collection/5 Must-Have Products for a GlamourGlow Look.jfif" alt="Product">
+                </div>
+                <div class="product-info">
+                    <h3>Velvet Evening Dress</h3>
+                    <div class="price-container">
+                        <span class="old-price">$400.00</span>
+                        <span class="new-price">$310.00</span>
+                    </div>
+                    <a href="add.html" class="buy-btn">Add to Bag</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="sale-badge">LIMITED</div>
+                <div class="image-box">
+                    <img src="collection/download.jfif" alt="Product">
+                </div>
+                <div class="product-info">
+                    <h3>Crystal Necklace</h3>
+                    <div class="price-container">
+                        <span class="old-price">$250.00</span>
+                        <span class="new-price">$195.00</span>
+                    </div>
+                    <a href="add.html" class="buy-btn">Add to Bag</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="sale-badge">HOT DEAL</div>
+                <div class="image-box">
+                    <img src="collection/Victoria’s Secret Beauty on Instagram_ _Just when you thought our mists & lotions couldn’t get any better, the core collection now comes in stunning new packaging__.jfif" alt="Product">
+                </div>
+                <div class="product-info">
+                    <h3>Silk Scarf</h3>
+                    <div class="price-container">
+                        <span class="old-price">$180.00</span>
+                        <span class="new-price">$145.00</span>
+                    </div>
+                    <a href="add.html" class="buy-btn">Add to Bag</a>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="sale-badge">SALE -50%</div>
+                <div class="image-box">
+                    <img src="collection/Victoria’s Secret Beauty on Instagram_ _Just when you thought our mists & lotions couldn’t get any better, the core collection now comes in stunning new packaging__.jfif" alt="Product">
+                </div>
+                <div class="product-info">
+                    <h3>Leather Handbag</h3>
+                    <div class="price-container">
+                        <span class="old-price">$450.00</span>
+                        <span class="new-price">$225.00</span>
+                    </div>
+                    <a href="add.html" class="buy-btn">Add to Bag</a>
+                </div>
+            </div>
+
+
+
+            <div class="product-card">
+                <div class="sale-badge">HOT DEAL</div>
+                <div class="image-box">
+                    <img src="collection/Мои нейросети _ гель для душа.jfif">
+                </div>
+                <div class="product-info">
+                    <h3>Silk Scarf</h3>
+                    <div class="price-container">
+                        <span class="old-price">$80.00</span>
+                        <span class="new-price">$45.00</span>
+                    </div>
+                    <a href="add.html" class="buy-btn">Add to Bag</a>
+                </div>
+            </div>
+
+
+            <div class="product-card">
+                <div class="sale-badge">HOT DEAL</div>
+                <div class="image-box">
+                    <img src="collection/🎀Our all in box lip gloss box is now available_🎀 • It contains all our five dry lip killer lipgloss • It has our color changing lipgloss, billionaire lipgloss , pink kiss me more lipgloss , clear lipgloss and our cherry blossom red .jfif" alt="Product">
+                </div>
+                <div class="product-info">
+                    <h3>Silk Scarf</h3>
+                    <div class="price-container">
+                        <span class="old-price">$80.00</span>
+                        <span class="new-price">$45.00</span>
+                    </div>
+                    <a href="add.html" class="buy-btn">Add to Bag</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
